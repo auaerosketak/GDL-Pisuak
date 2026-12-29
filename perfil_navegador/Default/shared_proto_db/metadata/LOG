@@ -1,3 +1,5 @@
-2026/12/29-01:33:02.757 c26 Reusing MANIFEST /home/runner/work/GDL-Pisuak/GDL-Pisuak/perfil_navegador/Default/shared_proto_db/metadata/MANIFEST-000001
-2026/12/29-01:33:02.757 c26 Recovering log #3
-2026/12/29-01:33:02.757 c26 Reusing old log /home/runner/work/GDL-Pisuak/GDL-Pisuak/perfil_navegador/Default/shared_proto_db/metadata/000003.log 
+2026/12/29-14:41:09.930 b4e Recovering log #3
+2026/12/29-14:41:09.930 b4e Level-0 table #3: started
+2026/12/29-14:41:09.931 b4e Level-0 table #3: 2604 bytes OK
+2026/12/29-14:41:09.932 b4e Delete type=0 #3
+2026/12/29-14:41:09.932 b4e Delete type=3 #1
