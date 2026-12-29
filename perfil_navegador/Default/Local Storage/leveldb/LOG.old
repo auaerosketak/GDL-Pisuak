@@ -1,3 +1,5 @@
-2026/12/29-01:33:02.745 c30 Reusing MANIFEST /home/runner/work/GDL-Pisuak/GDL-Pisuak/perfil_navegador/Default/Local Storage/leveldb/MANIFEST-000001
-2026/12/29-01:33:02.747 c30 Recovering log #3
-2026/12/29-01:33:02.748 c30 Reusing old log /home/runner/work/GDL-Pisuak/GDL-Pisuak/perfil_navegador/Default/Local Storage/leveldb/000003.log 
+2026/12/29-14:41:09.863 b56 Recovering log #3
+2026/12/29-14:41:09.864 b56 Level-0 table #3: started
+2026/12/29-14:41:09.867 b56 Level-0 table #3: 6243 bytes OK
+2026/12/29-14:41:09.874 b56 Delete type=0 #3
+2026/12/29-14:41:09.874 b56 Delete type=3 #1
