@@ -1,5 +1,5 @@
-2026/12/29-23:12:32.457 af1 Recovering log #4
-2026/12/29-23:12:32.457 af1 Level-0 table #6: started
-2026/12/29-23:12:32.504 af1 Level-0 table #6: 124 bytes OK
-2026/12/29-23:12:32.699 af1 Delete type=3 #2
-2026/12/29-23:12:32.699 af1 Delete type=0 #4
+2026/12/30-05:21:33.837 a4f Recovering log #7
+2026/12/30-05:21:33.837 a4f Level-0 table #9: started
+2026/12/30-05:21:33.838 a4f Level-0 table #9: 124 bytes OK
+2026/12/30-05:21:33.846 a4f Delete type=0 #7
+2026/12/30-05:21:33.846 a4f Delete type=3 #5
