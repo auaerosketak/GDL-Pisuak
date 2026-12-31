@@ -1,2 +1,5 @@
-2026/12/29-23:12:36.999 b12 Creating DB /home/runner/work/GDL-Pisuak/GDL-Pisuak/perfil_navegador/Default/WebStorage/3/FileSystem/t/Paths since it was missing.
-2026/12/29-23:12:37.000 b12 Delete type=3 #1
+2026/12/31-13:59:58.328 d06 Recovering log #3
+2026/12/31-13:59:58.328 d06 Level-0 table #5: started
+2026/12/31-13:59:58.329 d06 Level-0 table #5: 275 bytes OK
+2026/12/31-13:59:58.331 d06 Delete type=3 #2
+2026/12/31-13:59:58.331 d06 Delete type=0 #3
