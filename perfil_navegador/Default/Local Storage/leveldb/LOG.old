@@ -1,5 +1,14 @@
-2026/12/31-13:59:54.218 d0f Recovering log #20
-2026/12/31-13:59:54.218 d0f Level-0 table #22: started
-2026/12/31-13:59:54.223 d0f Level-0 table #22: 194 bytes OK
-2026/12/31-13:59:54.228 d0f Delete type=3 #18
-2026/12/31-13:59:54.228 d0f Delete type=0 #20
+2026/12/31-23:14:29.164 a35 Recovering log #23
+2026/12/31-23:14:29.164 a35 Level-0 table #25: started
+2026/12/31-23:14:29.176 a35 Level-0 table #25: 194 bytes OK
+2026/12/31-23:14:29.181 a35 Delete type=3 #21
+2026/12/31-23:14:29.181 a35 Delete type=0 #23
+2026/12/31-23:14:29.182 a3c Compacting 4@0 + 1@1 files
+2026/12/31-23:14:29.185 a3c Generated table #27@0: 10 keys, 744 bytes
+2026/12/31-23:14:29.185 a3c Compacted 4@0 + 1@1 files => 744 bytes
+2026/12/31-23:14:29.185 a3c compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/31-23:14:29.189 a3c Delete type=2 #19
+2026/12/31-23:14:29.189 a3c Delete type=2 #14
+2026/12/31-23:14:29.189 a3c Delete type=2 #22
+2026/12/31-23:14:29.189 a3c Delete type=2 #25
+2026/12/31-23:14:29.189 a3c Delete type=2 #16
